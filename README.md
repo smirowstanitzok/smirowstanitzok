@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Lambda canary deployments with CDK and alarm rollback](https://sascha-ms.de/en/lambda-canary-deployments-cdk)
-- [DynamoDB pagination: build a cursor API with Lambda](https://sascha-ms.de/en/dynamodb-pagination-cursor-api-lambda)
-- [Pairwise LLM judge: detect and measure position bias](https://sascha-ms.de/en/pairwise-llm-judge-position-bias)
-- [Holiday cover for dev teams: handover template](https://sascha-ms.de/en/organize-holiday-cover-dev-team)
-- [Year-end change freeze: checklist and CI gate](https://sascha-ms.de/en/year-end-change-freeze-checklist-ci-gate)
+- [Hono on AWS Lambda: REST API with Serverless Framework](https://sascha-ms.de/en/hono-aws-lambda-serverless-framework)
+- [RAG Chunking: Split Documents Right with TypeScript](https://sascha-ms.de/en/rag-chunking-typescript)
+- [Appreciation in teams: a guide for team leads](https://sascha-ms.de/en/appreciation-in-teams)
+- [neverthrow TypeScript guide: chaining Results cleanly](https://sascha-ms.de/en/neverthrow-typescript)
+- [Step Functions Express vs Standard: Costs Compared](https://sascha-ms.de/en/step-functions-express-vs-standard)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
