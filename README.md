@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Hono on AWS Lambda: REST API with Serverless Framework](https://sascha-ms.de/en/hono-aws-lambda-serverless-framework)
-- [RAG Chunking: Split Documents Right with TypeScript](https://sascha-ms.de/en/rag-chunking-typescript)
-- [Appreciation in teams: a guide for team leads](https://sascha-ms.de/en/appreciation-in-teams)
-- [neverthrow TypeScript guide: chaining Results cleanly](https://sascha-ms.de/en/neverthrow-typescript)
-- [Step Functions Express vs Standard: Costs Compared](https://sascha-ms.de/en/step-functions-express-vs-standard)
+- [SQS FIFO with Lambda: ordering per message group](https://sascha-ms.de/en/sqs-fifo-with-lambda)
+- [DynamoDB write sharding: avoid hot partitions](https://sascha-ms.de/en/dynamodb-write-sharding)
+- [Team health check: agenda, questions and template](https://sascha-ms.de/en/team-health-check)
+- [Evaluate RAG retrieval: recall@k and MRR in TypeScript](https://sascha-ms.de/en/evaluate-rag-retrieval-recall-mrr)
+- [Serverless &amp; AI in brief: week 48/2026](https://sascha-ms.de/en/serverless-ai-in-brief-week-48-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
