@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [SQS FIFO with Lambda: ordering per message group](https://sascha-ms.de/en/sqs-fifo-with-lambda)
-- [DynamoDB write sharding: avoid hot partitions](https://sascha-ms.de/en/dynamodb-write-sharding)
-- [Team health check: agenda, questions and template](https://sascha-ms.de/en/team-health-check)
-- [Evaluate RAG retrieval: recall@k and MRR in TypeScript](https://sascha-ms.de/en/evaluate-rag-retrieval-recall-mrr)
-- [Serverless &amp; AI in brief: week 48/2026](https://sascha-ms.de/en/serverless-ai-in-brief-week-48-2026)
+- [Structured Interview Guide for Developer Teams](https://sascha-ms.de/en/structured-interview-guide-developer-teams)
+- [IAM Credential Broker: OAuth for Lambda without secrets](https://sascha-ms.de/en/iam-credential-broker-lambda)
+- [S3 Intelligent-Tiering as default storage class](https://sascha-ms.de/en/s3-intelligent-tiering-default)
+- [CloudFormation proactive controls: stop data loss on deploy](https://sascha-ms.de/en/cloudformation-proactive-controls)
+- [AWS Amplify Gen 3: build a web app with Postgres and auth](https://sascha-ms.de/en/aws-amplify-gen-3-postgres-auth)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
