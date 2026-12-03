@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Structured Interview Guide for Developer Teams](https://sascha-ms.de/en/structured-interview-guide-developer-teams)
-- [IAM Credential Broker: OAuth for Lambda without secrets](https://sascha-ms.de/en/iam-credential-broker-lambda)
-- [S3 Intelligent-Tiering as default storage class](https://sascha-ms.de/en/s3-intelligent-tiering-default)
-- [CloudFormation proactive controls: stop data loss on deploy](https://sascha-ms.de/en/cloudformation-proactive-controls)
-- [AWS Amplify Gen 3: build a web app with Postgres and auth](https://sascha-ms.de/en/aws-amplify-gen-3-postgres-auth)
+- [Rejecting job candidates: templates and deadlines](https://sascha-ms.de/en/rejecting-job-candidates)
+- [DynamoDB Lock: A Distributed Lease Lock for Lambda](https://sascha-ms.de/en/dynamodb-lock-lambda-lease)
+- [Cap Amazon Bedrock Costs with AWS AI Budgets](https://sascha-ms.de/en/cap-amazon-bedrock-costs-ai-budgets)
+- [Athena DuckDB from Lambda: a TypeScript guide](https://sascha-ms.de/en/athena-duckdb-lambda-typescript)
+- [Claude Managed Agents on Bedrock: Run Agents from Lambda](https://sascha-ms.de/en/claude-managed-agents-bedrock-lambda)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
