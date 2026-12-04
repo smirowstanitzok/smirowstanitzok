@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Rejecting job candidates: templates and deadlines](https://sascha-ms.de/en/rejecting-job-candidates)
-- [DynamoDB Lock: A Distributed Lease Lock for Lambda](https://sascha-ms.de/en/dynamodb-lock-lambda-lease)
-- [Cap Amazon Bedrock Costs with AWS AI Budgets](https://sascha-ms.de/en/cap-amazon-bedrock-costs-ai-budgets)
-- [Athena DuckDB from Lambda: a TypeScript guide](https://sascha-ms.de/en/athena-duckdb-lambda-typescript)
-- [Claude Managed Agents on Bedrock: Run Agents from Lambda](https://sascha-ms.de/en/claude-managed-agents-bedrock-lambda)
+- [Model routing with Bedrock: cheaper, still good](https://sascha-ms.de/en/model-routing-bedrock)
+- [State machine in TypeScript without a library](https://sascha-ms.de/en/state-machine-typescript)
+- [IAM Agent Identity: give every AI agent on AWS a name](https://sascha-ms.de/en/iam-agent-identity)
+- [Part-time team members: plan your dev team fairly](https://sascha-ms.de/en/part-time-team-members)
+- [Event versioning with EventBridge: evolve schemas safely](https://sascha-ms.de/en/event-versioning-eventbridge)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
