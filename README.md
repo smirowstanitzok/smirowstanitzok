@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [SSRF in AI agents: build a safe web tool with undici](https://sascha-ms.de/en/ssrf-ai-agents)
-- [Leadership job sharing: leading a team as a pair](https://sascha-ms.de/en/leadership-job-sharing)
-- [Load shedding with Lambda: reject overload on purpose](https://sascha-ms.de/en/load-shedding-lambda)
-- [Consumer-Driven Contract Tests for Events with TypeScript](https://sascha-ms.de/en/consumer-driven-contract-tests-events)
-- [AI Retrospective: How Your Team Evaluates AI Tools](https://sascha-ms.de/en/ai-retrospective)
+- [Probation review: a guide with questions for team leads](https://sascha-ms.de/en/probation-review-guide)
+- [Serverless monorepo with npm workspaces and TypeScript](https://sascha-ms.de/en/serverless-monorepo-npm-workspaces)
+- [Test Prompt Injection: Guardrail Tests for AI Agents](https://sascha-ms.de/en/test-prompt-injection-ai-agents)
+- [S3 lifecycle rules with Serverless Framework and CDK](https://sascha-ms.de/en/s3-lifecycle-rules)
+- [API Gateway Step Functions: sync workflows without Lambda](https://sascha-ms.de/en/api-gateway-step-functions-integration)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
