@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Probation review: a guide with questions for team leads](https://sascha-ms.de/en/probation-review-guide)
-- [Serverless monorepo with npm workspaces and TypeScript](https://sascha-ms.de/en/serverless-monorepo-npm-workspaces)
-- [Test Prompt Injection: Guardrail Tests for AI Agents](https://sascha-ms.de/en/test-prompt-injection-ai-agents)
-- [S3 lifecycle rules with Serverless Framework and CDK](https://sascha-ms.de/en/s3-lifecycle-rules)
-- [API Gateway Step Functions: sync workflows without Lambda](https://sascha-ms.de/en/api-gateway-step-functions-integration)
+- [API Gateway SQS integration: buffer requests without Lambda](https://sascha-ms.de/en/api-gateway-sqs-integration)
+- [Setting Team Goals: A Workshop Guide with Lightweight OKRs](https://sascha-ms.de/en/setting-team-goals)
+- [Local LLMs with Ollama: getting started in TypeScript](https://sascha-ms.de/en/local-llms-ollama)
+- [DynamoDB Single-Table Design: A TypeScript Guide](https://sascha-ms.de/en/dynamodb-single-table-design)
+- [Serverless &amp; AI in brief: week 49/2026](https://sascha-ms.de/en/serverless-ai-in-brief-week-49-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
