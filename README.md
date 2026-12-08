@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [API Gateway SQS integration: buffer requests without Lambda](https://sascha-ms.de/en/api-gateway-sqs-integration)
-- [Setting Team Goals: A Workshop Guide with Lightweight OKRs](https://sascha-ms.de/en/setting-team-goals)
-- [Local LLMs with Ollama: getting started in TypeScript](https://sascha-ms.de/en/local-llms-ollama)
-- [DynamoDB Single-Table Design: A TypeScript Guide](https://sascha-ms.de/en/dynamodb-single-table-design)
-- [Serverless &amp; AI in brief: week 49/2026](https://sascha-ms.de/en/serverless-ai-in-brief-week-49-2026)
+- [CSV import with Lambda: streaming large files from S3](https://sascha-ms.de/en/csv-import-lambda-s3)
+- [JSONata in Step Functions: a hands-on guide with tests](https://sascha-ms.de/en/jsonata-step-functions)
+- [DynamoDB LeadingKeys: isolate tenant data with IAM](https://sascha-ms.de/en/dynamodb-leadingkeys)
+- [Onboarding buddy: a practical guide with checklist](https://sascha-ms.de/en/onboarding-buddy-guide)
+- [Ollama embeddings: semantic search with TypeScript](https://sascha-ms.de/en/ollama-embeddings-semantic-search)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
