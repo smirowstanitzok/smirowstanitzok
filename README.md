@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
+- [RAG with Ollama: Local Answers with Sources in TypeScript](https://sascha-ms.de/en/rag-ollama-typescript)
+- [How to organize a hackathon: a guide for dev teams](https://sascha-ms.de/en/organize-hackathon-dev-teams)
+- [Embedded metric format: business metrics from Lambda](https://sascha-ms.de/en/embedded-metric-format-lambda)
+- [S3 tenant isolation: one prefix per tenant with IAM](https://sascha-ms.de/en/s3-tenant-isolation)
 - [CSV import with Lambda: streaming large files from S3](https://sascha-ms.de/en/csv-import-lambda-s3)
-- [JSONata in Step Functions: a hands-on guide with tests](https://sascha-ms.de/en/jsonata-step-functions)
-- [DynamoDB LeadingKeys: isolate tenant data with IAM](https://sascha-ms.de/en/dynamodb-leadingkeys)
-- [Onboarding buddy: a practical guide with checklist](https://sascha-ms.de/en/onboarding-buddy-guide)
-- [Ollama embeddings: semantic search with TypeScript](https://sascha-ms.de/en/ollama-embeddings-semantic-search)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
