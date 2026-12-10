@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [RAG with Ollama: Local Answers with Sources in TypeScript](https://sascha-ms.de/en/rag-ollama-typescript)
-- [How to organize a hackathon: a guide for dev teams](https://sascha-ms.de/en/organize-hackathon-dev-teams)
-- [Embedded metric format: business metrics from Lambda](https://sascha-ms.de/en/embedded-metric-format-lambda)
-- [S3 tenant isolation: one prefix per tenant with IAM](https://sascha-ms.de/en/s3-tenant-isolation)
-- [CSV import with Lambda: streaming large files from S3](https://sascha-ms.de/en/csv-import-lambda-s3)
+- [Switch Bedrock models without a deployment](https://sascha-ms.de/en/switch-bedrock-models-without-deployment)
+- [Bedrock legacy models: an EOL check with Lambda](https://sascha-ms.de/en/bedrock-legacy-models-eol-check)
+- [S3 Object Lock event holds: retention after an event](https://sascha-ms.de/en/s3-object-lock-event-hold)
+- [Generate PDF with Lambda: invoices in TypeScript](https://sascha-ms.de/en/generate-pdf-lambda)
+- [Mentoring in Your Team: A Practical Guide](https://sascha-ms.de/en/mentoring-in-your-team)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
