@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
+- [Git worktrees for AI agents: parallel without conflicts](https://sascha-ms.de/en/git-worktrees-ai-agents)
+- [Architecture principles workshop: a guide for teams](https://sascha-ms.de/en/architecture-principles-workshop)
 - [Switch Bedrock models without a deployment](https://sascha-ms.de/en/switch-bedrock-models-without-deployment)
 - [Bedrock legacy models: an EOL check with Lambda](https://sascha-ms.de/en/bedrock-legacy-models-eol-check)
 - [S3 Object Lock event holds: retention after an event](https://sascha-ms.de/en/s3-object-lock-event-hold)
-- [Generate PDF with Lambda: invoices in TypeScript](https://sascha-ms.de/en/generate-pdf-lambda)
-- [Mentoring in Your Team: A Practical Guide](https://sascha-ms.de/en/mentoring-in-your-team)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
