@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Git worktrees for AI agents: parallel without conflicts](https://sascha-ms.de/en/git-worktrees-ai-agents)
-- [Architecture principles workshop: a guide for teams](https://sascha-ms.de/en/architecture-principles-workshop)
-- [Switch Bedrock models without a deployment](https://sascha-ms.de/en/switch-bedrock-models-without-deployment)
-- [Bedrock legacy models: an EOL check with Lambda](https://sascha-ms.de/en/bedrock-legacy-models-eol-check)
-- [S3 Object Lock event holds: retention after an event](https://sascha-ms.de/en/s3-object-lock-event-hold)
+- [AI agent team rules: working with parallel agents](https://sascha-ms.de/en/ai-agent-team-rules)
+- [GitHub refresh token: renew user tokens safely in Lambda](https://sascha-ms.de/en/github-refresh-token-lambda)
+- [Parse Excel CSV in Node.js: encoding, semicolons, commas](https://sascha-ms.de/en/parse-excel-csv-nodejs)
+- [Lambda event filtering: react only to status changes](https://sascha-ms.de/en/lambda-event-filtering-status-changes)
+- [AWS Health events in team chat with EventBridge](https://sascha-ms.de/en/aws-health-events-team-chat)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
