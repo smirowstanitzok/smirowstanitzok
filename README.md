@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [AI agent team rules: working with parallel agents](https://sascha-ms.de/en/ai-agent-team-rules)
-- [GitHub refresh token: renew user tokens safely in Lambda](https://sascha-ms.de/en/github-refresh-token-lambda)
-- [Parse Excel CSV in Node.js: encoding, semicolons, commas](https://sascha-ms.de/en/parse-excel-csv-nodejs)
-- [Lambda event filtering: react only to status changes](https://sascha-ms.de/en/lambda-event-filtering-status-changes)
-- [AWS Health events in team chat with EventBridge](https://sascha-ms.de/en/aws-health-events-team-chat)
+- [Read Excel with Node.js: stream .xlsx files with exceljs](https://sascha-ms.de/en/read-excel-nodejs-exceljs)
+- [Glue work in teams: share invisible work fairly](https://sascha-ms.de/en/glue-work-teams)
+- [Tasks for AI agents: an issue template that works](https://sascha-ms.de/en/tasks-for-ai-agents)
+- [Lambda Runtime Management: Auto, FunctionUpdate, Manual](https://sascha-ms.de/en/lambda-runtime-management)
+- [Serverless &amp; AI in brief: week 50/2026](https://sascha-ms.de/en/serverless-ai-in-brief-week-50-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
