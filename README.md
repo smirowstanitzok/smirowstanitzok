@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Read Excel with Node.js: stream .xlsx files with exceljs](https://sascha-ms.de/en/read-excel-nodejs-exceljs)
-- [Glue work in teams: share invisible work fairly](https://sascha-ms.de/en/glue-work-teams)
-- [Tasks for AI agents: an issue template that works](https://sascha-ms.de/en/tasks-for-ai-agents)
-- [Lambda Runtime Management: Auto, FunctionUpdate, Manual](https://sascha-ms.de/en/lambda-runtime-management)
-- [Serverless &amp; AI in brief: week 50/2026](https://sascha-ms.de/en/serverless-ai-in-brief-week-50-2026)
+- [Validate CSV with Zod and Valibot in TypeScript](https://sascha-ms.de/en/validate-csv-zod-valibot)
+- [Hexagonal architecture with AWS Lambda in TypeScript](https://sascha-ms.de/en/hexagonal-architecture-lambda-typescript)
+- [How to split a team: a guide for growing dev teams](https://sascha-ms.de/en/split-team)
+- [Stream large JSON files in AWS Lambda with Node.js](https://sascha-ms.de/en/stream-large-json-files-lambda)
+- [Lambda out of memory error: find and fix memory crashes](https://sascha-ms.de/en/lambda-out-of-memory-error)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
