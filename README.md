@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Validate CSV with Zod and Valibot in TypeScript](https://sascha-ms.de/en/validate-csv-zod-valibot)
-- [Hexagonal architecture with AWS Lambda in TypeScript](https://sascha-ms.de/en/hexagonal-architecture-lambda-typescript)
-- [How to split a team: a guide for growing dev teams](https://sascha-ms.de/en/split-team)
-- [Stream large JSON files in AWS Lambda with Node.js](https://sascha-ms.de/en/stream-large-json-files-lambda)
-- [Lambda out of memory error: find and fix memory crashes](https://sascha-ms.de/en/lambda-out-of-memory-error)
+- [Evaluate LLM classification in TypeScript](https://sascha-ms.de/en/evaluate-llm-classification-typescript)
+- [Lambda memory leak: find it with Node.js heap snapshots](https://sascha-ms.de/en/lambda-memory-leak-heap-snapshots)
+- [Leading two teams: a guide after splitting a team](https://sascha-ms.de/en/leading-two-teams)
+- [dependency-cruiser rules: enforce architecture in CI](https://sascha-ms.de/en/dependency-cruiser-rules)
+- [SES Autonomous Replies: AI email answers with Lambda](https://sascha-ms.de/en/ses-autonomous-replies-lambda)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
