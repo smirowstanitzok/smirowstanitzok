@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Evaluate LLM classification in TypeScript](https://sascha-ms.de/en/evaluate-llm-classification-typescript)
-- [Lambda memory leak: find it with Node.js heap snapshots](https://sascha-ms.de/en/lambda-memory-leak-heap-snapshots)
-- [Leading two teams: a guide after splitting a team](https://sascha-ms.de/en/leading-two-teams)
-- [dependency-cruiser rules: enforce architecture in CI](https://sascha-ms.de/en/dependency-cruiser-rules)
-- [SES Autonomous Replies: AI email answers with Lambda](https://sascha-ms.de/en/ses-autonomous-replies-lambda)
+- [Measure LLM confidence: when AI should say “unsure”](https://sascha-ms.de/en/measure-llm-confidence)
+- [Tech lead role description: a template for dev teams](https://sascha-ms.de/en/tech-lead-role-description)
+- [Lambda log level: JSON logging without code changes](https://sascha-ms.de/en/lambda-log-level)
+- [CloudWatch Logs Insights queries for AWS Lambda](https://sascha-ms.de/en/cloudwatch-logs-insights-queries-lambda)
+- [Claude Code subagents: custom agents for review and tests](https://sascha-ms.de/en/claude-code-subagents)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
