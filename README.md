@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
+- [Create Excel files in Node.js: .xlsx reports from Lambda](https://sascha-ms.de/en/create-excel-files-nodejs)
+- [Team kickoff in January: agenda, questions, template](https://sascha-ms.de/en/team-kickoff-january)
+- [Claude Code GitHub Actions: AI reviews via Amazon Bedrock](https://sascha-ms.de/en/claude-code-github-actions-bedrock)
+- [Security Hub for free: what AWS now gives away](https://sascha-ms.de/en/security-hub-free)
 - [Measure LLM confidence: when AI should say “unsure”](https://sascha-ms.de/en/measure-llm-confidence)
-- [Tech lead role description: a template for dev teams](https://sascha-ms.de/en/tech-lead-role-description)
-- [Lambda log level: JSON logging without code changes](https://sascha-ms.de/en/lambda-log-level)
-- [CloudWatch Logs Insights queries for AWS Lambda](https://sascha-ms.de/en/cloudwatch-logs-insights-queries-lambda)
-- [Claude Code subagents: custom agents for review and tests](https://sascha-ms.de/en/claude-code-subagents)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
