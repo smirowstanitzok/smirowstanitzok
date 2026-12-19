@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Create Excel files in Node.js: .xlsx reports from Lambda](https://sascha-ms.de/en/create-excel-files-nodejs)
-- [Team kickoff in January: agenda, questions, template](https://sascha-ms.de/en/team-kickoff-january)
-- [Claude Code GitHub Actions: AI reviews via Amazon Bedrock](https://sascha-ms.de/en/claude-code-github-actions-bedrock)
-- [Security Hub for free: what AWS now gives away](https://sascha-ms.de/en/security-hub-free)
-- [Measure LLM confidence: when AI should say “unsure”](https://sascha-ms.de/en/measure-llm-confidence)
+- [DynamoDB BatchWriteItem: retry UnprocessedItems safely](https://sascha-ms.de/en/dynamodb-batchwriteitem-retry)
+- [Architecture rules for AI agents with Claude Code hooks](https://sascha-ms.de/en/architecture-rules-ai-agents)
+- [Team learning time: a 2027 learning plan for dev teams](https://sascha-ms.de/en/team-learning-time-plan)
+- [Environment per pull request with GitHub Actions](https://sascha-ms.de/en/environment-per-pull-request)
+- [Liberating Structures for developer teams: 5 methods](https://sascha-ms.de/en/liberating-structures-developer-teams)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
