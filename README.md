@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [DynamoDB BatchWriteItem: retry UnprocessedItems safely](https://sascha-ms.de/en/dynamodb-batchwriteitem-retry)
-- [Architecture rules for AI agents with Claude Code hooks](https://sascha-ms.de/en/architecture-rules-ai-agents)
-- [Team learning time: a 2027 learning plan for dev teams](https://sascha-ms.de/en/team-learning-time-plan)
-- [Environment per pull request with GitHub Actions](https://sascha-ms.de/en/environment-per-pull-request)
-- [Liberating Structures for developer teams: 5 methods](https://sascha-ms.de/en/liberating-structures-developer-teams)
+- [Cloud Costs in the Team: Showback Before Chargeback](https://sascha-ms.de/en/cloud-costs-team-showback)
+- [DynamoDB BatchGetItem: handling UnprocessedKeys](https://sascha-ms.de/en/dynamodb-batchgetitem-unprocessedkeys)
+- [npm Trusted Publishing: Publish Without Tokens](https://sascha-ms.de/en/npm-trusted-publishing)
+- [Serverless &amp; AI in brief: week 51/2026](https://sascha-ms.de/en/serverless-ai-in-brief-week-51-2026)
+- [Bedrock tool use in TypeScript: an agent loop on Lambda](https://sascha-ms.de/en/bedrock-tool-use-typescript-lambda)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
