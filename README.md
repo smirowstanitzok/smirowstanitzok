@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Cloud Costs in the Team: Showback Before Chargeback](https://sascha-ms.de/en/cloud-costs-team-showback)
-- [DynamoDB BatchGetItem: handling UnprocessedKeys](https://sascha-ms.de/en/dynamodb-batchgetitem-unprocessedkeys)
-- [npm Trusted Publishing: Publish Without Tokens](https://sascha-ms.de/en/npm-trusted-publishing)
-- [Serverless &amp; AI in brief: week 51/2026](https://sascha-ms.de/en/serverless-ai-in-brief-week-51-2026)
-- [Bedrock tool use in TypeScript: an agent loop on Lambda](https://sascha-ms.de/en/bedrock-tool-use-typescript-lambda)
+- [Event Sourcing with DynamoDB: Build an Event Store on Lambda](https://sascha-ms.de/en/event-sourcing-dynamodb)
+- [Engineering Career Ladder: Template for a Technical Track](https://sascha-ms.de/en/engineering-career-ladder)
+- [Estimate Serverless Costs: Template and Worked Example](https://sascha-ms.de/en/estimate-serverless-costs)
+- [DataLoader in Lambda: Fix the GraphQL N+1 Problem](https://sascha-ms.de/en/dataloader-lambda-graphql-n-plus-1)
+- [Testing AI agents: golden tasks with TypeScript and Vitest](https://sascha-ms.de/en/testing-ai-agents-golden-tasks)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
