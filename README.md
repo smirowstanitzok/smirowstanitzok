@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
+- [Multi-turn evals: testing chatbots with a simulated user](https://sascha-ms.de/en/multi-turn-evals-simulated-user)
+- [Becoming a Staff Engineer: What Changes Day to Day](https://sascha-ms.de/en/becoming-staff-engineer)
+- [Dual package with TypeScript: ship ESM and CommonJS](https://sascha-ms.de/en/dual-package-typescript)
+- [Event Sourcing Snapshots in DynamoDB with Lambda](https://sascha-ms.de/en/event-sourcing-snapshots-dynamodb)
 - [Event Sourcing with DynamoDB: Build an Event Store on Lambda](https://sascha-ms.de/en/event-sourcing-dynamodb)
-- [Engineering Career Ladder: Template for a Technical Track](https://sascha-ms.de/en/engineering-career-ladder)
-- [Estimate Serverless Costs: Template and Worked Example](https://sascha-ms.de/en/estimate-serverless-costs)
-- [DataLoader in Lambda: Fix the GraphQL N+1 Problem](https://sascha-ms.de/en/dataloader-lambda-graphql-n-plus-1)
-- [Testing AI agents: golden tasks with TypeScript and Vitest](https://sascha-ms.de/en/testing-ai-agents-golden-tasks)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
