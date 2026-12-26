@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Rename a CloudFormation Stack with Stack Aliases](https://sascha-ms.de/en/rename-cloudformation-stack)
-- [RFC process for teams: template, workflow, deadlines](https://sascha-ms.de/en/rfc-process-team-template)
-- [Service Control Policies: Lock Down Sandbox Accounts](https://sascha-ms.de/en/service-control-policies-sandbox-accounts)
-- [AWS Sandbox Account for AI Agents: Safe Access](https://sascha-ms.de/en/aws-sandbox-account-ai-agents)
-- [CloudFormation Express Mode: Faster Deploys in Dev](https://sascha-ms.de/en/cloudformation-express-mode)
+- [Migrate Lambda to arm64: a step-by-step Graviton guide](https://sascha-ms.de/en/migrate-lambda-arm64-graviton)
+- [Stakeholder analysis for team leads: map and plan](https://sascha-ms.de/en/stakeholder-analysis-team-leads)
+- [Extract PDF data with AI: Bedrock and Lambda](https://sascha-ms.de/en/extract-pdf-data-ai)
+- [Property-Based Testing with fast-check in TypeScript](https://sascha-ms.de/en/property-based-testing-fast-check)
+- [Characterization Tests with AI: Refactor Legacy Code Safely](https://sascha-ms.de/en/characterization-tests-ai)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
