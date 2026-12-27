@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Migrate Lambda to arm64: a step-by-step Graviton guide](https://sascha-ms.de/en/migrate-lambda-arm64-graviton)
-- [Stakeholder analysis for team leads: map and plan](https://sascha-ms.de/en/stakeholder-analysis-team-leads)
-- [Extract PDF data with AI: Bedrock and Lambda](https://sascha-ms.de/en/extract-pdf-data-ai)
-- [Property-Based Testing with fast-check in TypeScript](https://sascha-ms.de/en/property-based-testing-fast-check)
-- [Characterization Tests with AI: Refactor Legacy Code Safely](https://sascha-ms.de/en/characterization-tests-ai)
+- [OpenTelemetry SQS Tracing: Trace Context Across Queues](https://sascha-ms.de/en/opentelemetry-sqs-tracing)
+- [Lambda OpenTelemetry: Replace the X-Ray SDK in Node.js](https://sascha-ms.de/en/lambda-opentelemetry-replace-xray-sdk)
+- [RACI matrix for tech teams: template and example](https://sascha-ms.de/en/raci-matrix-tech-teams)
+- [Mutation Testing with Stryker: Test Your Tests with AI](https://sascha-ms.de/en/mutation-testing-stryker)
+- [Managing up: clarify expectations with your manager](https://sascha-ms.de/en/managing-up)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
