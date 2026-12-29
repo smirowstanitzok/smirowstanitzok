@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [OpenTelemetry SQS Tracing: Trace Context Across Queues](https://sascha-ms.de/en/opentelemetry-sqs-tracing)
-- [Lambda OpenTelemetry: Replace the X-Ray SDK in Node.js](https://sascha-ms.de/en/lambda-opentelemetry-replace-xray-sdk)
-- [RACI matrix for tech teams: template and example](https://sascha-ms.de/en/raci-matrix-tech-teams)
-- [Mutation Testing with Stryker: Test Your Tests with AI](https://sascha-ms.de/en/mutation-testing-stryker)
-- [Managing up: clarify expectations with your manager](https://sascha-ms.de/en/managing-up)
+- [Merging two teams: the first 90 days as a team lead](https://sascha-ms.de/en/merging-two-teams)
+- [Fix Bedrock ThrottlingException: retries and max_tokens](https://sascha-ms.de/en/fix-bedrock-throttlingexception)
+- [Tombstone Events: Distribute Deletions Safely](https://sascha-ms.de/en/tombstone-events-dynamodb-lambda)
+- [GraphQL fragment reuse limit in GraphQL.js explained](https://sascha-ms.de/en/graphql-fragment-reuse-limit)
+- [Test Race Conditions with fast-check in TypeScript](https://sascha-ms.de/en/test-race-conditions-fast-check)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
