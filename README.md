@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [DACI framework: team decisions with a template](https://sascha-ms.de/en/daci-framework)
-- [GraphQL Query Complexity: Stop Costly Queries in Apollo](https://sascha-ms.de/en/graphql-query-complexity-apollo)
-- [Slack channel naming conventions for teams](https://sascha-ms.de/en/slack-channel-naming-conventions)
-- [UUIDv7 vs ULID: Sortable IDs for DynamoDB in TypeScript](https://sascha-ms.de/en/uuidv7-vs-ulid-dynamodb)
-- [Bedrock monitoring: CloudWatch alarms for throttling](https://sascha-ms.de/en/bedrock-monitoring-cloudwatch-alarms)
+- [Detecting AI hallucinations: verify quotes in TypeScript](https://sascha-ms.de/en/detecting-ai-hallucinations-typescript)
+- [Throttling with DynamoDB: at most one run per window](https://sascha-ms.de/en/throttling-with-dynamodb)
+- [Hand over your team: a guide for leaving managers](https://sascha-ms.de/en/hand-over-team-guide-managers)
+- [Debounce with AWS Lambda: many changes, one run](https://sascha-ms.de/en/debounce-aws-lambda-sqs)
+- [Time to first token: measure Bedrock streaming in Lambda](https://sascha-ms.de/en/time-to-first-token-bedrock-lambda)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
