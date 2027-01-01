@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
-- [Detecting AI hallucinations: verify quotes in TypeScript](https://sascha-ms.de/en/detecting-ai-hallucinations-typescript)
-- [Throttling with DynamoDB: at most one run per window](https://sascha-ms.de/en/throttling-with-dynamodb)
-- [Hand over your team: a guide for leaving managers](https://sascha-ms.de/en/hand-over-team-guide-managers)
-- [Debounce with AWS Lambda: many changes, one run](https://sascha-ms.de/en/debounce-aws-lambda-sqs)
-- [Time to first token: measure Bedrock streaming in Lambda](https://sascha-ms.de/en/time-to-first-token-bedrock-lambda)
+- [Avoid micromanagement: a guide for team leads](https://sascha-ms.de/en/avoid-micromanagement-team-leads)
+- [Reminders with EventBridge Scheduler and Lambda](https://sascha-ms.de/en/reminders-eventbridge-scheduler)
+- [How to run a sprint review: agenda, questions, template](https://sascha-ms.de/en/run-sprint-review-agenda)
+- [Bedrock invocation logging: set up and analyze](https://sascha-ms.de/en/bedrock-invocation-logging)
+- [Biome instead of ESLint and Prettier in TypeScript](https://sascha-ms.de/en/biome-instead-of-eslint)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
