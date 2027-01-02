@@ -17,11 +17,11 @@ On **[sascha-ms.de](https://sascha-ms.de/)** I write about AI in everyday develo
 **Latest articles**
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Run Backlog Refinement: Agenda, Splitting, Template](https://sascha-ms.de/en/run-backlog-refinement)
+- [Biome GritQL plugins: custom lint rules for Lambda](https://sascha-ms.de/en/biome-gritql-plugins-lambda)
+- [How to Run Sprint Planning: Agenda, Goal, Template](https://sascha-ms.de/en/run-sprint-planning)
+- [Mask CloudWatch Logs: protect PII in Lambda logs](https://sascha-ms.de/en/mask-cloudwatch-logs)
 - [Avoid micromanagement: a guide for team leads](https://sascha-ms.de/en/avoid-micromanagement-team-leads)
-- [Reminders with EventBridge Scheduler and Lambda](https://sascha-ms.de/en/reminders-eventbridge-scheduler)
-- [How to run a sprint review: agenda, questions, template](https://sascha-ms.de/en/run-sprint-review-agenda)
-- [Bedrock invocation logging: set up and analyze](https://sascha-ms.de/en/bedrock-invocation-logging)
-- [Biome instead of ESLint and Prettier in TypeScript](https://sascha-ms.de/en/biome-instead-of-eslint)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles](https://sascha-ms.de/en/blog/) · [Talks](https://sascha-ms.de/en/talks/) · [About me](https://sascha-ms.de/en/about/)
